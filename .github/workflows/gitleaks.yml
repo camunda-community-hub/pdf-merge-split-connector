@@ -17,5 +17,5 @@ jobs:
           fetch-depth: 0  # scan full history for PRs
 
       - name: Run Gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         # v2 auto-discovers .gitleaks.toml and produces SARIF/artifact
